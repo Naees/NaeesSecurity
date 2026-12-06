@@ -15,7 +15,7 @@
     "validate": "npm run optimize-images && npm run build"
   },
   "dependencies": {
-    "@astrojs/rss": "^4.0.19",
+    "@astrojs/rss": "^4.0.20",
     "@astrojs/sitemap": "^3.7.4",
     "astro": "^7.2.2"
   },
